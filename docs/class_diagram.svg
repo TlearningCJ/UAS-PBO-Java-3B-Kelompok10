@@ -1,0 +1,397 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="2480" height="1400" viewBox="0 0 2480 1400">
+<defs>
+  <marker id="tri" viewBox="0 0 14 14" refX="13" refY="7" markerWidth="14" markerHeight="14" markerUnits="userSpaceOnUse" orient="auto"><path d="M1 1 L13 7 L1 13 Z" fill="#fff" stroke="#334155" stroke-width="1.3"/></marker>
+  <marker id="open" viewBox="0 0 12 12" refX="11" refY="6" markerWidth="11" markerHeight="11" markerUnits="userSpaceOnUse" orient="auto"><path d="M1 1 L11 6 L1 11" fill="none" stroke="#334155" stroke-width="1.3"/></marker>
+  <marker id="dia" viewBox="0 0 18 10" refX="1" refY="5" markerWidth="18" markerHeight="10" markerUnits="userSpaceOnUse" orient="auto"><path d="M1 5 L9 1 L17 5 L9 9 Z" fill="#334155"/></marker>
+</defs>
+<style>
+  text { font-family: 'Segoe UI', Arial, sans-serif; fill: #0f172a; }
+  .cn { font-size: 13.5px; font-weight: 700; text-anchor: middle; }
+  .st { font-size: 11px; text-anchor: middle; fill: #475569; }
+  .m { font-family: Consolas, 'Courier New', monospace; font-size: 12px; }
+  .ul { text-decoration: underline; }
+  .it { font-style: italic; }
+  .sep { stroke: #334155; stroke-width: 1; }
+  .ln { stroke: #334155; stroke-width: 1.3; }
+  .dash { stroke-dasharray: 6 4; }
+  .pk { stroke: #64748b; stroke-width: 1.6; }
+  .lbl { font-size: 11.5px; fill: #334155; font-style: italic; }
+  .note { font-size: 11.5px; fill: #64748b; font-style: italic; }
+  .pkg { font-size: 13px; font-weight: 700; }
+  .title { font-size: 22px; font-weight: 700; }
+  .sub { font-size: 13px; fill: #475569; }
+  .lg { font-size: 12px; fill: #334155; }
+</style>
+<rect width="2480" height="1400" fill="#fff"/>
+
+<text x="22" y="38" class="title">Class Diagram — Sistem Manajemen Co-Working Space &amp; Rental PC Gaming (CoWork Hub)</text>
+<text x="22" y="60" class="sub">Java Swing + JDBC (MySQL) · 3 package: gui (tampilan), operasi (model &amp; logika bisnis), database (DAO / akses data)</text>
+<g transform="translate(1480,22)">
+  <rect x="0" y="0" width="986" height="58" rx="6" fill="#fff" stroke="#cbd5e1"/>
+  <path d="M14 18 H64" class="ln" marker-end="url(#tri)"/><text x="72" y="22" class="lg">Generalisasi (extends)</text>
+  <path d="M230 18 H280" class="ln" marker-start="url(#dia)" marker-end="url(#open)"/><text x="288" y="22" class="lg">Komposisi</text>
+  <path d="M370 18 H420" class="ln" marker-end="url(#open)"/><text x="428" y="22" class="lg">Asosiasi</text>
+  <path d="M500 18 H550" class="ln dash" marker-end="url(#open)"/><text x="558" y="22" class="lg">Dependensi («use»)</text>
+  <text x="14" y="44" class="lg">Visibility:  + public   - private   # protected   ~ package</text>
+  <text x="420" y="44" class="lg m ul">static (garis bawah)</text>
+  <text x="560" y="44" class="lg m it">abstract (miring)</text>
+  <text x="700" y="44" class="lg">kotak abu putus-putus = class Java Swing</text>
+</g>
+<rect x="1462" y="95" width="1006" height="1205" rx="10" fill="#fef3c7" fill-opacity=".18" stroke="#d97706" stroke-width="1.4" stroke-dasharray="7 4"/>
+<text x="1476" y="117" class="pkg" fill="#d97706">«package» operasi</text>
+<rect x="826" y="95" width="584" height="1205" rx="10" fill="#dcfce7" fill-opacity=".18" stroke="#16a34a" stroke-width="1.4" stroke-dasharray="7 4"/>
+<text x="840" y="117" class="pkg" fill="#16a34a">«package» database</text>
+<rect x="14" y="95" width="776" height="1205" rx="10" fill="#e0e7ff" fill-opacity=".18" stroke="#6366f1" stroke-width="1.4" stroke-dasharray="7 4"/>
+<text x="28" y="117" class="pkg" fill="#6366f1">«package» gui</text>
+<rect x="300" y="160" width="150" height="34" rx="3" fill="#f1f5f9" stroke="#94a3b8" stroke-width="1.3" stroke-dasharray="5 3"/>
+<text x="375" y="175" class="st">«javax.swing»</text>
+<text x="375" y="191" class="cn">JFrame</text>
+<rect x="40" y="270" width="260" height="106" rx="3" fill="#fff" stroke="#334155" stroke-width="1.3"/>
+<rect x="40.65" y="270.65" width="258.7" height="25.35" fill="#e0e7ff"/>
+<text x="170" y="287" class="cn">LoginForm</text>
+<line x1="40" y1="296" x2="300" y2="296" class="sep"/>
+<line x1="40" y1="304" x2="300" y2="304" class="sep"/>
+<text x="48" y="320" class="m">+ LoginForm()</text>
+<text x="48" y="336" class="m">- login() : void</text>
+<text x="48" y="352" class="m">- muatMiniUnit() : void</text>
+<text x="48" y="368" class="m ul">+ main(args : String[]) : void</text>
+<rect x="340" y="270" width="410" height="248" rx="3" fill="#fff" stroke="#334155" stroke-width="1.3"/>
+<rect x="340.65" y="270.65" width="408.7" height="39.35" fill="#e0e7ff"/>
+<text x="545" y="285" class="st">«abstract»</text>
+<text x="545" y="301" class="cn it">MainFormCore</text>
+<line x1="340" y1="310" x2="750" y2="310" class="sep"/>
+<text x="348" y="330" class="m"># komputerDAO : KomputerDAO</text>
+<text x="348" y="346" class="m"># sesiDAO : SesiDAO</text>
+<text x="348" y="362" class="m"># memberDAO : MemberDAO</text>
+<text x="348" y="378" class="m"># namaOperator : String</text>
+<text x="348" y="394" class="m"># semuaUnit : List&lt;Fasilitas&gt;</text>
+<text x="348" y="410" class="m"># semuaMember : List&lt;Member&gt;</text>
+<text x="348" y="426" class="m"># memberMap : Map&lt;Integer, Member&gt;</text>
+<text x="348" y="442" class="m"># aktifList : List&lt;Sesi&gt;</text>
+<text x="348" y="458" class="m"># sesiMember : Map&lt;Integer, Sesi&gt;</text>
+<text x="348" y="474" class="m"># sudahBunyi : Set&lt;Integer&gt;</text>
+<text x="348" y="490" class="m"># topupMap : Map&lt;Integer, Topup&gt;</text>
+<line x1="340" y1="494" x2="750" y2="494" class="sep"/>
+<text x="348" y="510" class="m it"># muatSemua() : void</text>
+<rect x="340" y="570" width="290" height="72" rx="3" fill="#fff" stroke="#334155" stroke-width="1.3"/>
+<rect x="340.65" y="570.65" width="288.7" height="39.35" fill="#e0e7ff"/>
+<text x="485" y="585" class="st">«abstract»</text>
+<text x="485" y="601" class="cn it">MainFormNavigasi</text>
+<line x1="340" y1="610" x2="630" y2="610" class="sep"/>
+<line x1="340" y1="618" x2="630" y2="618" class="sep"/>
+<text x="348" y="634" class="m"># detik() : void</text>
+<text x="640" y="610" class="note">sidebar + timer 1 detik</text>
+<rect x="340" y="672" width="290" height="56" rx="3" fill="#fff" stroke="#334155" stroke-width="1.3"/>
+<rect x="340.65" y="672.65" width="288.7" height="39.35" fill="#e0e7ff"/>
+<text x="485" y="687" class="st">«abstract»</text>
+<text x="485" y="703" class="cn it">MainFormSesi</text>
+<line x1="340" y1="712" x2="630" y2="712" class="sep"/>
+<line x1="340" y1="720" x2="630" y2="720" class="sep"/>
+<text x="640" y="704" class="note">halaman Sesi Aktif</text>
+<rect x="340" y="758" width="290" height="56" rx="3" fill="#fff" stroke="#334155" stroke-width="1.3"/>
+<rect x="340.65" y="758.65" width="288.7" height="39.35" fill="#e0e7ff"/>
+<text x="485" y="773" class="st">«abstract»</text>
+<text x="485" y="789" class="cn it">MainFormKomputer</text>
+<line x1="340" y1="798" x2="630" y2="798" class="sep"/>
+<line x1="340" y1="806" x2="630" y2="806" class="sep"/>
+<text x="640" y="790" class="note">halaman Unit (CRUD)</text>
+<rect x="340" y="844" width="290" height="56" rx="3" fill="#fff" stroke="#334155" stroke-width="1.3"/>
+<rect x="340.65" y="844.65" width="288.7" height="39.35" fill="#e0e7ff"/>
+<text x="485" y="859" class="st">«abstract»</text>
+<text x="485" y="875" class="cn it">MainFormMember</text>
+<line x1="340" y1="884" x2="630" y2="884" class="sep"/>
+<line x1="340" y1="892" x2="630" y2="892" class="sep"/>
+<text x="640" y="876" class="note">halaman Member</text>
+<rect x="340" y="930" width="290" height="56" rx="3" fill="#fff" stroke="#334155" stroke-width="1.3"/>
+<rect x="340.65" y="930.65" width="288.7" height="39.35" fill="#e0e7ff"/>
+<text x="485" y="945" class="st">«abstract»</text>
+<text x="485" y="961" class="cn it">MainFormRiwayat</text>
+<line x1="340" y1="970" x2="630" y2="970" class="sep"/>
+<line x1="340" y1="978" x2="630" y2="978" class="sep"/>
+<text x="640" y="962" class="note">halaman Riwayat</text>
+<rect x="340" y="1016" width="290" height="58" rx="3" fill="#fff" stroke="#334155" stroke-width="1.3"/>
+<rect x="340.65" y="1016.65" width="288.7" height="25.35" fill="#e0e7ff"/>
+<text x="485" y="1033" class="cn">MainFormRekap</text>
+<line x1="340" y1="1042" x2="630" y2="1042" class="sep"/>
+<line x1="340" y1="1050" x2="630" y2="1050" class="sep"/>
+<text x="348" y="1066" class="m">+ muatSemua() : void</text>
+<text x="640" y="1049" class="note">halaman Rekap</text>
+<rect x="340" y="1104" width="290" height="58" rx="3" fill="#fff" stroke="#334155" stroke-width="1.3"/>
+<rect x="340.65" y="1104.65" width="288.7" height="25.35" fill="#e0e7ff"/>
+<text x="485" y="1121" class="cn">MainForm</text>
+<line x1="340" y1="1130" x2="630" y2="1130" class="sep"/>
+<line x1="340" y1="1138" x2="630" y2="1138" class="sep"/>
+<text x="348" y="1154" class="m">+ MainForm(namaOperator : String)</text>
+<text x="640" y="1137" class="note">jendela utama</text>
+<rect x="40" y="690" width="170" height="34" rx="3" fill="#f1f5f9" stroke="#94a3b8" stroke-width="1.3" stroke-dasharray="5 3"/>
+<text x="125" y="705" class="st">«javax.swing»</text>
+<text x="125" y="721" class="cn">JDialog</text>
+<rect x="34" y="790" width="300" height="106" rx="3" fill="#fff" stroke="#334155" stroke-width="1.3"/>
+<rect x="34.65" y="790.65" width="298.7" height="25.35" fill="#e0e7ff"/>
+<text x="184" y="807" class="cn">DialogBayar</text>
+<line x1="34" y1="816" x2="334" y2="816" class="sep"/>
+<line x1="34" y1="824" x2="334" y2="824" class="sep"/>
+<text x="42" y="840" class="m ul">+ tampil(induk, judul, ket, total): String</text>
+<text x="42" y="856" class="m">- gantiMetode() : void</text>
+<text x="42" y="872" class="m">- hitungKembalian() : void</text>
+<text x="42" y="888" class="m">- konfirmasi() : void</text>
+<rect x="34" y="960" width="300" height="90" rx="3" fill="#fff" stroke="#334155" stroke-width="1.3"/>
+<rect x="34.65" y="960.65" width="298.7" height="25.35" fill="#e0e7ff"/>
+<text x="184" y="977" class="cn">InvoiceDialog</text>
+<line x1="34" y1="986" x2="334" y2="986" class="sep"/>
+<line x1="34" y1="994" x2="334" y2="994" class="sep"/>
+<text x="42" y="1010" class="m">+ InvoiceDialog(owner, inv : Invoice)</text>
+<text x="42" y="1026" class="m">~ simpanPng() : void</text>
+<text x="42" y="1042" class="m">~ cetak() : void</text>
+<rect x="840" y="160" width="530" height="106" rx="3" fill="#fff" stroke="#334155" stroke-width="1.3"/>
+<rect x="840.65" y="160.65" width="528.7" height="25.35" fill="#dcfce7"/>
+<text x="1105" y="177" class="cn">KoneksiDB</text>
+<line x1="840" y1="186" x2="1370" y2="186" class="sep"/>
+<text x="848" y="206" class="m ul">- URL : String</text>
+<text x="848" y="222" class="m ul">- USER : String</text>
+<text x="848" y="238" class="m ul">- PASS : String</text>
+<line x1="840" y1="242" x2="1370" y2="242" class="sep"/>
+<text x="848" y="258" class="m ul">+ getConnection() : Connection</text>
+<rect x="840" y="300" width="530" height="58" rx="3" fill="#fff" stroke="#334155" stroke-width="1.3"/>
+<rect x="840.65" y="300.65" width="528.7" height="25.35" fill="#dcfce7"/>
+<text x="1105" y="317" class="cn">OperatorDAO</text>
+<line x1="840" y1="326" x2="1370" y2="326" class="sep"/>
+<line x1="840" y1="334" x2="1370" y2="334" class="sep"/>
+<text x="848" y="350" class="m">+ login(username : String, password : String) : String</text>
+<rect x="840" y="390" width="530" height="138" rx="3" fill="#fff" stroke="#334155" stroke-width="1.3"/>
+<rect x="840.65" y="390.65" width="528.7" height="25.35" fill="#dcfce7"/>
+<text x="1105" y="407" class="cn">KomputerDAO</text>
+<line x1="840" y1="416" x2="1370" y2="416" class="sep"/>
+<line x1="840" y1="424" x2="1370" y2="424" class="sep"/>
+<text x="848" y="440" class="m">+ semua() : List&lt;Fasilitas&gt;</text>
+<text x="848" y="456" class="m">+ tersedia() : List&lt;Fasilitas&gt;</text>
+<text x="848" y="472" class="m">+ tambah(nama : String, jenis : String) : void</text>
+<text x="848" y="488" class="m">+ ubah(id : int, nama : String, status : String, jenis : String) : void</text>
+<text x="848" y="504" class="m">+ ubahStatus(id : int, status : String) : boolean</text>
+<text x="848" y="520" class="m">+ hapus(id : int) : void</text>
+<rect x="840" y="560" width="530" height="138" rx="3" fill="#fff" stroke="#334155" stroke-width="1.3"/>
+<rect x="840.65" y="560.65" width="528.7" height="25.35" fill="#dcfce7"/>
+<text x="1105" y="577" class="cn">MemberDAO</text>
+<line x1="840" y1="586" x2="1370" y2="586" class="sep"/>
+<line x1="840" y1="594" x2="1370" y2="594" class="sep"/>
+<text x="848" y="610" class="m">+ semua() : List&lt;Member&gt;</text>
+<text x="848" y="626" class="m">+ tambah(nama : String, noHp : String) : void</text>
+<text x="848" y="642" class="m">+ ubah(id : int, nama : String, noHp : String) : void</text>
+<text x="848" y="658" class="m">+ hapus(id : int) : void</text>
+<text x="848" y="674" class="m">+ riwayatTopup() : List&lt;Topup&gt;</text>
+<text x="848" y="690" class="m">+ topup(idMember : int, rupiah : int, metode : String) : void</text>
+<rect x="840" y="730" width="530" height="250" rx="3" fill="#fff" stroke="#334155" stroke-width="1.3"/>
+<rect x="840.65" y="730.65" width="528.7" height="25.35" fill="#dcfce7"/>
+<text x="1105" y="747" class="cn">SesiDAO</text>
+<line x1="840" y1="756" x2="1370" y2="756" class="sep"/>
+<line x1="840" y1="764" x2="1370" y2="764" class="sep"/>
+<text x="848" y="780" class="m ul">+ hitungMenit(mulai, akhir : LocalDateTime) : int</text>
+<text x="848" y="796" class="m ul">+ hitungBiaya(menit : int, jenis : String, targetMenit : Integer) : int</text>
+<text x="848" y="812" class="m ul">+ batasMenitSaldo(saldo : int, jenis : String) : int</text>
+<text x="848" y="828" class="m">+ mulai(idPc, pelanggan, idMember, targetMenit, metode) : void</text>
+<text x="848" y="844" class="m">+ tambahBilling(idSesi, tambahMenit, metode) : void</text>
+<text x="848" y="860" class="m">+ selesai(idSesi, operator, metode, akhir, otomatis) : Invoice</text>
+<text x="848" y="876" class="m">+ invoice(idSesi : int) : Invoice</text>
+<text x="848" y="892" class="m">+ aktif() : List&lt;Sesi&gt;</text>
+<text x="848" y="908" class="m">+ riwayat() : List&lt;Sesi&gt;</text>
+<text x="848" y="924" class="m">+ rekapPerJenis(tahun : int, bulan : int) : List&lt;Rekap&gt;</text>
+<text x="848" y="940" class="m">+ rekapPerHari(tahun : int, bulan : int) : List&lt;Rekap&gt;</text>
+<text x="848" y="956" class="m">+ rekapPerMetode(tahun : int, bulan : int) : List&lt;Rekap&gt;</text>
+<text x="848" y="972" class="m">+ pendapatanHariIni() : int</text>
+<rect x="840" y="1030" width="530" height="90" rx="3" fill="#fff" stroke="#334155" stroke-width="1.3"/>
+<rect x="840.65" y="1030.65" width="528.7" height="25.35" fill="#dcfce7"/>
+<text x="1105" y="1047" class="cn">Migrasi</text>
+<line x1="840" y1="1056" x2="1370" y2="1056" class="sep"/>
+<line x1="840" y1="1064" x2="1370" y2="1064" class="sep"/>
+<text x="848" y="1080" class="m ul">+ jalankan() : void</text>
+<text x="848" y="1096" class="m ul">- tambahKolom(c, tabel, kolom, definisi) : boolean</text>
+<text x="848" y="1112" class="m ul">- konversiSaldoLama(c : Connection) : void</text>
+<rect x="1710" y="160" width="470" height="280" rx="3" fill="#fff" stroke="#334155" stroke-width="1.3"/>
+<rect x="1710.65" y="160.65" width="468.7" height="39.35" fill="#fef3c7"/>
+<text x="1945" y="175" class="st">«abstract»</text>
+<text x="1945" y="191" class="cn it">Fasilitas</text>
+<line x1="1710" y1="200" x2="2180" y2="200" class="sep"/>
+<text x="1718" y="220" class="m">- id : int</text>
+<text x="1718" y="236" class="m">- nama : String</text>
+<text x="1718" y="252" class="m">- status : String</text>
+<line x1="1710" y1="256" x2="2180" y2="256" class="sep"/>
+<text x="1718" y="272" class="m"># Fasilitas(id : int, nama : String, status : String)</text>
+<text x="1718" y="288" class="m it">+ getJenis() : String</text>
+<text x="1718" y="304" class="m it">+ getLabelJenis() : String</text>
+<text x="1718" y="320" class="m it">+ getTarifPerJam() : int</text>
+<text x="1718" y="336" class="m">+ hitungBiaya(menit : int) : int</text>
+<text x="1718" y="352" class="m ul">+ buat(id, nama, status, jenis : String) : Fasilitas</text>
+<text x="1718" y="368" class="m ul">+ tarifUntuk(jenis : String) : int</text>
+<text x="1718" y="384" class="m">+ getId() : int</text>
+<text x="1718" y="400" class="m">+ getNama() : String</text>
+<text x="1718" y="416" class="m">+ getStatus() : String</text>
+<text x="1718" y="432" class="m">+ toString() : String</text>
+<rect x="1480" y="490" width="300" height="138" rx="3" fill="#fff" stroke="#334155" stroke-width="1.3"/>
+<rect x="1480.65" y="490.65" width="298.7" height="25.35" fill="#fef3c7"/>
+<text x="1630" y="507" class="cn">PCReguler</text>
+<line x1="1480" y1="516" x2="1780" y2="516" class="sep"/>
+<text x="1488" y="536" class="m ul">+ JENIS : String = &quot;REGULER&quot;</text>
+<text x="1488" y="552" class="m ul">+ TARIF : int = 5000</text>
+<line x1="1480" y1="556" x2="1780" y2="556" class="sep"/>
+<text x="1488" y="572" class="m">+ PCReguler(id, nama, status)</text>
+<text x="1488" y="588" class="m">+ getJenis() : String</text>
+<text x="1488" y="604" class="m">+ getLabelJenis() : String</text>
+<text x="1488" y="620" class="m">+ getTarifPerJam() : int</text>
+<rect x="1805" y="490" width="300" height="138" rx="3" fill="#fff" stroke="#334155" stroke-width="1.3"/>
+<rect x="1805.65" y="490.65" width="298.7" height="25.35" fill="#fef3c7"/>
+<text x="1955" y="507" class="cn">PCVip</text>
+<line x1="1805" y1="516" x2="2105" y2="516" class="sep"/>
+<text x="1813" y="536" class="m ul">+ JENIS : String = &quot;VIP&quot;</text>
+<text x="1813" y="552" class="m ul">+ TARIF : int = 8000</text>
+<line x1="1805" y1="556" x2="2105" y2="556" class="sep"/>
+<text x="1813" y="572" class="m">+ PCVip(id, nama, status)</text>
+<text x="1813" y="588" class="m">+ getJenis() : String</text>
+<text x="1813" y="604" class="m">+ getLabelJenis() : String</text>
+<text x="1813" y="620" class="m">+ getTarifPerJam() : int</text>
+<rect x="2130" y="490" width="300" height="138" rx="3" fill="#fff" stroke="#334155" stroke-width="1.3"/>
+<rect x="2130.65" y="490.65" width="298.7" height="25.35" fill="#fef3c7"/>
+<text x="2280" y="507" class="cn">MeetingRoom</text>
+<line x1="2130" y1="516" x2="2430" y2="516" class="sep"/>
+<text x="2138" y="536" class="m ul">+ JENIS : String = &quot;MEETING&quot;</text>
+<text x="2138" y="552" class="m ul">+ TARIF : int = 25000</text>
+<line x1="2130" y1="556" x2="2430" y2="556" class="sep"/>
+<text x="2138" y="572" class="m">+ MeetingRoom(id, nama, status)</text>
+<text x="2138" y="588" class="m">+ getJenis() : String</text>
+<text x="2138" y="604" class="m">+ getLabelJenis() : String</text>
+<text x="2138" y="620" class="m">+ getTarifPerJam() : int</text>
+<rect x="1480" y="690" width="300" height="202" rx="3" fill="#fff" stroke="#334155" stroke-width="1.3"/>
+<rect x="1480.65" y="690.65" width="298.7" height="25.35" fill="#fef3c7"/>
+<text x="1630" y="707" class="cn">Member</text>
+<line x1="1480" y1="716" x2="1780" y2="716" class="sep"/>
+<text x="1488" y="736" class="m">- id : int</text>
+<text x="1488" y="752" class="m">- nama : String</text>
+<text x="1488" y="768" class="m">- noHp : String</text>
+<text x="1488" y="784" class="m">- saldo : int</text>
+<text x="1488" y="800" class="m">- tglDaftar : LocalDateTime</text>
+<line x1="1480" y1="804" x2="1780" y2="804" class="sep"/>
+<text x="1488" y="820" class="m">+ Member(id, nama, noHp, saldo, tglDaftar)</text>
+<text x="1488" y="836" class="m">+ getter semua atribut</text>
+<text x="1488" y="852" class="m ul">+ menitDari(rupiah, tarifPerJam) : int</text>
+<text x="1488" y="868" class="m ul">+ formatWaktu(menit : int) : String</text>
+<text x="1488" y="884" class="m">+ toString() : String</text>
+<rect x="1805" y="690" width="300" height="282" rx="3" fill="#fff" stroke="#334155" stroke-width="1.3"/>
+<rect x="1805.65" y="690.65" width="298.7" height="25.35" fill="#fef3c7"/>
+<text x="1955" y="707" class="cn">Sesi</text>
+<line x1="1805" y1="716" x2="2105" y2="716" class="sep"/>
+<text x="1813" y="736" class="m">- idSesi : int</text>
+<text x="1813" y="752" class="m">- namaPc : String</text>
+<text x="1813" y="768" class="m">- jenis : String</text>
+<text x="1813" y="784" class="m">- pelanggan : String</text>
+<text x="1813" y="800" class="m">- mulai : LocalDateTime</text>
+<text x="1813" y="816" class="m">- selesai : LocalDateTime</text>
+<text x="1813" y="832" class="m">- durasiMenit : Integer</text>
+<text x="1813" y="848" class="m">- totalBiaya : Integer</text>
+<text x="1813" y="864" class="m">- idMember : Integer</text>
+<text x="1813" y="880" class="m">- targetMenit : Integer</text>
+<text x="1813" y="896" class="m">- metodeBayar : String</text>
+<line x1="1805" y1="900" x2="2105" y2="900" class="sep"/>
+<text x="1813" y="916" class="m">+ Sesi(...)  «3 constructor, overloading»</text>
+<text x="1813" y="932" class="m">+ getter semua atribut</text>
+<text x="1813" y="948" class="m">+ isMember() : boolean</text>
+<text x="1813" y="964" class="m">+ adaBilling() : boolean</text>
+<rect x="2130" y="690" width="300" height="394" rx="3" fill="#fff" stroke="#334155" stroke-width="1.3"/>
+<rect x="2130.65" y="690.65" width="298.7" height="25.35" fill="#fef3c7"/>
+<text x="2280" y="707" class="cn">Invoice</text>
+<line x1="2130" y1="716" x2="2430" y2="716" class="sep"/>
+<text x="2138" y="736" class="m">- idSesi : int</text>
+<text x="2138" y="752" class="m">- operator : String</text>
+<text x="2138" y="768" class="m">- pelanggan : String</text>
+<text x="2138" y="784" class="m">- namaMember : String</text>
+<text x="2138" y="800" class="m">- noHp : String</text>
+<text x="2138" y="816" class="m">- unit : String</text>
+<text x="2138" y="832" class="m">- fasilitas : Fasilitas</text>
+<text x="2138" y="848" class="m">- mulai : LocalDateTime</text>
+<text x="2138" y="864" class="m">- selesai : LocalDateTime</text>
+<text x="2138" y="880" class="m">- durasiMenit : int</text>
+<text x="2138" y="896" class="m">- biayaNormal : int</text>
+<text x="2138" y="912" class="m">- saldoTerpakai : int</text>
+<text x="2138" y="928" class="m">- sisaSaldo : int</text>
+<text x="2138" y="944" class="m">- totalBayar : int</text>
+<text x="2138" y="960" class="m">- saldoRupiah : boolean</text>
+<text x="2138" y="976" class="m">- metodeBayar : String</text>
+<line x1="2130" y1="980" x2="2430" y2="980" class="sep"/>
+<text x="2138" y="996" class="m">+ Invoice(...)  «3 constructor»</text>
+<text x="2138" y="1012" class="m">+ getter semua atribut</text>
+<text x="2138" y="1028" class="m">+ getNomor() : String</text>
+<text x="2138" y="1044" class="m">+ isMember() : boolean</text>
+<text x="2138" y="1060" class="m">+ getPotongan() : int</text>
+<text x="2138" y="1076" class="m">+ getLabelMetode() : String</text>
+<rect x="1480" y="940" width="300" height="154" rx="3" fill="#fff" stroke="#334155" stroke-width="1.3"/>
+<rect x="1480.65" y="940.65" width="298.7" height="25.35" fill="#fef3c7"/>
+<text x="1630" y="957" class="cn">Topup</text>
+<line x1="1480" y1="966" x2="1780" y2="966" class="sep"/>
+<text x="1488" y="986" class="m">- idTopup : int</text>
+<text x="1488" y="1002" class="m">- namaMember : String</text>
+<text x="1488" y="1018" class="m">- harga : int</text>
+<text x="1488" y="1034" class="m">- waktu : LocalDateTime</text>
+<text x="1488" y="1050" class="m">- metodeBayar : String</text>
+<line x1="1480" y1="1054" x2="1780" y2="1054" class="sep"/>
+<text x="1488" y="1070" class="m">+ Topup(id, member, harga, waktu, metode)</text>
+<text x="1488" y="1086" class="m">+ getter semua atribut</text>
+<rect x="1805" y="1020" width="300" height="138" rx="3" fill="#fff" stroke="#334155" stroke-width="1.3"/>
+<rect x="1805.65" y="1020.65" width="298.7" height="25.35" fill="#fef3c7"/>
+<text x="1955" y="1037" class="cn">Rekap</text>
+<line x1="1805" y1="1046" x2="2105" y2="1046" class="sep"/>
+<text x="1813" y="1066" class="m">- kunci : String</text>
+<text x="1813" y="1082" class="m">- jumlahSesi : int</text>
+<text x="1813" y="1098" class="m">- totalMenit : int</text>
+<text x="1813" y="1114" class="m">- pendapatan : int</text>
+<line x1="1805" y1="1118" x2="2105" y2="1118" class="sep"/>
+<text x="1813" y="1134" class="m">+ Rekap(kunci, jumlah, menit, pendapatan)</text>
+<text x="1813" y="1150" class="m">+ getter semua atribut</text>
+<rect x="2130" y="1130" width="300" height="136" rx="3" fill="#fff" stroke="#334155" stroke-width="1.3"/>
+<rect x="2130.65" y="1130.65" width="298.7" height="39.35" fill="#fef3c7"/>
+<text x="2280" y="1145" class="st">«final, utility»</text>
+<text x="2280" y="1161" class="cn">Pembayaran</text>
+<line x1="2130" y1="1170" x2="2430" y2="1170" class="sep"/>
+<text x="2138" y="1190" class="m ul">+ TUNAI : String = &quot;TUNAI&quot;</text>
+<text x="2138" y="1206" class="m ul">+ QRIS : String = &quot;QRIS&quot;</text>
+<text x="2138" y="1222" class="m ul">+ SALDO : String = &quot;SALDO&quot;</text>
+<line x1="2130" y1="1226" x2="2430" y2="1226" class="sep"/>
+<text x="2138" y="1242" class="m">- Pembayaran()</text>
+<text x="2138" y="1258" class="m ul">+ label(metode : String) : String</text>
+<path d="M170 270 L170 226 L545 226 L545 270" fill="none" class="ln"/>
+<path d="M375 226 L375 194" fill="none" class="ln" marker-end="url(#tri)"/>
+<path d="M490 570 L490 518" fill="none" class="ln" marker-end="url(#tri)"/>
+<path d="M490 672 L490 642" fill="none" class="ln" marker-end="url(#tri)"/>
+<path d="M490 758 L490 728" fill="none" class="ln" marker-end="url(#tri)"/>
+<path d="M490 844 L490 814" fill="none" class="ln" marker-end="url(#tri)"/>
+<path d="M490 930 L490 900" fill="none" class="ln" marker-end="url(#tri)"/>
+<path d="M490 1016 L490 986" fill="none" class="ln" marker-end="url(#tri)"/>
+<path d="M490 1104 L490 1074" fill="none" class="ln" marker-end="url(#tri)"/>
+<path d="M94 790 L94 724" fill="none" class="ln" marker-end="url(#tri)"/>
+<path d="M34 1005 L24 1005 L24 707 L40 707" fill="none" class="ln" marker-end="url(#tri)"/>
+<path d="M750 326 L770 326 L770 420 L840 420" fill="none" class="ln" marker-start="url(#dia)" marker-end="url(#open)"/>
+<text x="826" y="415" class="lbl" text-anchor="end">1</text>
+<path d="M750 358 L784 358 L784 590 L840 590" fill="none" class="ln" marker-start="url(#dia)" marker-end="url(#open)"/>
+<text x="826" y="585" class="lbl" text-anchor="end">1</text>
+<path d="M750 342 L798 342 L798 760 L840 760" fill="none" class="ln" marker-start="url(#dia)" marker-end="url(#open)"/>
+<text x="826" y="755" class="lbl" text-anchor="end">1</text>
+<path d="M70 270 L70 132 L816 132 L816 329 L840 329" fill="none" class="ln dash" marker-end="url(#open)"/>
+<text x="600" y="126" class="lbl">«use» login</text>
+<path d="M1370 314 L1392 314 L1392 213" fill="none" class="ln"/>
+<path d="M1370 404 L1392 404 L1392 213" fill="none" class="ln"/>
+<path d="M1370 574 L1392 574 L1392 213" fill="none" class="ln"/>
+<path d="M1370 744 L1392 744 L1392 213" fill="none" class="ln"/>
+<path d="M1370 1044 L1392 1044 L1392 213" fill="none" class="ln"/>
+<path d="M1392 213 L1370 213" fill="none" class="ln dash" marker-end="url(#open)"/>
+<text x="1370" y="153" class="lbl" text-anchor="end">semua DAO «use» KoneksiDB.getConnection()</text>
+<rect x="1389.5" y="210.5" width="5" height="5" fill="#334155"/>
+<path d="M1630 490 L1630 465 L2280 465 L2280 490" fill="none" class="ln"/>
+<path d="M1955 490 L1955 440" fill="none" class="ln" marker-end="url(#tri)"/>
+<text x="1965" y="457" class="lbl">extends (inheritance)</text>
+<path d="M2430 828 L2452 828 L2452 220 L2180 220" fill="none" class="ln" marker-end="url(#open)"/>
+<text x="2190" y="214" class="lbl">- fasilitas</text>
+<text x="2190" y="235" class="lbl">1</text>
+<path d="M2280 1084 L2280 1130" fill="none" class="ln dash" marker-end="url(#open)"/>
+<text x="2288" y="1111" class="lbl">«use»</text>
+<path d="M1410 1150 L1462 1150" fill="none" class="ln dash pk" marker-end="url(#open)"/>
+<text x="1470" y="1168" class="lbl">«use» DAO membuat objek model</text>
+<path d="M400 1300 L400 1340 L1965 1340 L1965 1300" fill="none" class="ln dash pk" marker-end="url(#open)"/>
+<text x="880" y="1334" class="lbl">«use»  gui menampilkan objek Fasilitas, Member, Sesi, Invoice, Topup, Rekap</text>
+</svg>
